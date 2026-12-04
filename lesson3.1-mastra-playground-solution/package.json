@@ -11,12 +11,12 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@ai-sdk/google": "^4.0.125",
-    "@mastra/core": "^1.85.0"
+    "@ai-sdk/google": "^4.0.129",
+    "@mastra/core": "^1.86.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "mastra": "^1.40.1",
+    "@types/node": "^26.6.11",
+    "mastra": "^1.40.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
